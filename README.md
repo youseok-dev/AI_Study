@@ -24,7 +24,7 @@ AI, ML, DL, LLM에 관한 공부하고, 공부한 내용을 정리합니다.
 - Transformer, Attention, Fine-tuning
 
 ### [07_RAG]
-- Embeding, 벡터 데이터베이스 및 검색
+- 임베딩, 벡터 데이터베이스 및 검색
 
 ### [08_Agent]
 - AI 에이전트 설계 및 구현
