@@ -5,14 +5,14 @@ AI, ML, DL, LLM에 관한 공부하고, 공부한 내용을 정리합니다.
 
 # :rocket: Contents
 
-### [01_Python] 
+# [01_Python] 
 - Python 문법 및 내부 동작 원리
 
 ### [02_Math]
 - 선형대수, 미적분, 확률 및 통계
 
 ### [03_ML]
-- 머신러닝 알고리즘 및 구현
+- Machine Learning Algorithm 및 구현
 
 ### [04_DL]
 - 신경망, 역전파, PyTorch
@@ -24,10 +24,10 @@ AI, ML, DL, LLM에 관한 공부하고, 공부한 내용을 정리합니다.
 - Transformer, Attention, Fine-tuning
 
 ### [07_RAG]
-- 임베딩, 벡터 데이터베이스 및 검색
+- Embedding, Vector DataBase 및 검색
 
 ### [08_Agent]
-- AI 에이전트 설계 및 구현
+- AI Agent 설계 및 구현
 
 ### [09_MLOps]
-- 모델 배포 및 운영
+- Model 배포 및 운영
