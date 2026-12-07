@@ -5,29 +5,29 @@ AI, ML, DL, LLM에 관한 공부하고, 공부한 내용을 정리합니다.
 
 # Contents
 
-### [01. Python] 
+### [01_Python] 
 - Python 문법 및 내부 동작 원리
 
-### [02. Mathematics]
+### [02_Math]
 - 선형대수, 미적분, 확률 및 통계
 
-### [03. Machine Learning]
+### [03_ML]
 - 머신러닝 알고리즘 및 구현
 
-### [04. Deep Learning]
+### [04_DL]
 - 신경망, 역전파, PyTorch
 
-### [05. NLP]
+### [05_NLP]
 - 자연어 처리
 
-### [06. LLM]
+### [06_LLM]
 - Transformer, Attention, Fine-tuning
 
-### [07. RAG]
+### [07_RAG]
 - 임베딩, 벡터 데이터베이스 및 검색
 
-### [08. AI Agent]
+### [08_Agent]
 - AI 에이전트 설계 및 구현
 
-### [09. MLOps]
+### [09_MLOps]
 - 모델 배포 및 운영
