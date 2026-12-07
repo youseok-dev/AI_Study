@@ -3,8 +3,7 @@ Study notes and implementations of AI, Machine Learning, Deep Learning, and LLM.
 
 # Contents
 
-## [01. Python]
-- Python 문법 및 내부 동작 원리
+- [01. Python] : Python 문법 및 내부 동작 원리
 
 ## [02. Mathematics]
 - 선형대수, 미적분, 확률 및 통계
