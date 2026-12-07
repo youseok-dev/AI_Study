@@ -3,5 +3,7 @@ Python Enhancement Proposal 8 의 약자로 Python 코드의 가독성과 일관
 
 <br>
 
-# :link: [PEP 8 - Style Guide for Python Code](https://peps.python.org/pep-0008/)
+# :link: Link
+[PEP 8 - Style Guide for Python Code](https://peps.python.org/pep-0008/)
+
 
