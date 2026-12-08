@@ -46,7 +46,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Unpacking
 - Comprehension
 
-### [Control Statements]
+### [Control Flow]
 - 조건문
 - 패턴 매칭
 - 반복문
@@ -55,6 +55,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - zip
 - break / continue
 - pass
+- Loop else
 
 ### [Function]
 - Declare / Call
@@ -146,6 +147,17 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Generic / TypeVar
 - Protocol
 - mypy
+
+### [I/O & Resource Management]
+- Input / Output
+- String Formatting
+- Text / Binary Files
+- pathlib
+- CSV
+- JSON
+- Pickle
+- Serialization / Deserialization
+- Context Manager / with
 
 ### [Concurrency & Parallelism]
 - Process / Thread
