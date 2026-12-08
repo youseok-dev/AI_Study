@@ -5,29 +5,29 @@ AI, ML, DL, LLM에 관한 공부하고, 공부한 내용을 정리합니다.
 
 # :computer: Summary
 
-### [01-Python] 
+### [01_Python] 
 - Python 문법 및 내부 동작 원리
 
-### [02-Math]
+### [02_Math]
 - 선형대수, 미적분, 확률 및 통계
 
-### [03-ML]
+### [03_ML]
 - Machine Learning Algorithm 및 구현
 
-### [04-DL]
+### [04_DL]
 - 신경망, 역전파, PyTorch
 
-### [05-NLP]
+### [05_NLP]
 - 자연어 처리
 
-### [06-LLM]
+### [06_LLM]
 - Transformer, Attention, Fine-tuning
 
-### [07-RAG]
+### [07_RAG]
 - Embedding, Vector DataBase 및 검색
 
-### [08-AI Agent]
+### [08_AI-Agent]
 - AI Agent 설계 및 구현
 
-### [09-MLOps]
+### [09_MLOps]
 - Model 배포 및 운영
