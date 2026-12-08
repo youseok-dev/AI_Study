@@ -6,14 +6,14 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 
 # :clipboard: Contents
 
-### [Basis]
+### [01_Basic]
 - 특징
 - PEP 8
 - Interpreter
 - CPython
 - Execution
 
-### [Variable]
+### [02_Variable]
 - Declare
 - Dynamic Typing
 - Strong Typing
@@ -26,7 +26,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Cast
 - Mutable / Immutable
 
-### [Operator]
+### [03_Operator]
 - 산술 연산자
 - 비교 연산자
 - 논리 연산자
@@ -36,7 +36,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - 객체 동일성 연산자
 - 연산자 우선순위
 
-### [Data Structure]
+### [04_Data-Structure]
 - List
 - Tuple
 - Dictionary
@@ -46,7 +46,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Unpacking
 - Comprehension
 
-### [Control Flow]
+### [05_Control-Flow]
 - 조건문
 - 패턴 매칭
 - 반복문
@@ -57,7 +57,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - pass
 - Loop else
 
-### [Function]
+### [06_Function]
 - Declare / Call
 - Parameter
 - Argument 
@@ -71,7 +71,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Closure
 - Decorator
 
-### [Class]
+### [07_Class]
 - Class / Instance
 - 생성
 - 초기화
@@ -92,7 +92,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Descriptor
 - Metaclass
 
-### [Memory]
+### [08_Memory]
 - Structure
 - Function Frame
 - Reference
@@ -106,19 +106,19 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - allocation / Deallocation
 - CPython Allocator
 
-### [Iterator]
+### [09_Iterator]
 - Iterable
 - Iterator
 - iter / next
 - Protocol
 
-### [Generator]
+### [10_Generator]
 - Generator
 - yield
 - Generator Expression
 - Lazy Evaluation
 
-### [Exception]
+### [11_Exception]
 - Exception
 - try / except / else / finally
 - raise
@@ -126,7 +126,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Exception Propagation
 - assert
 
-### [Module / Package]
+### [12_Module / Package]
 - Module
 - Package
 - import / from
@@ -139,7 +139,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - pyproject.toml
 - Dependency Management
 
-### [Type Hint]
+### [13_Type-Hint]
 - Variable Type Annotation
 - Function Type Annotation
 - Optional / Union
@@ -148,7 +148,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Protocol
 - mypy
 
-### [I/O & Resource Management]
+### [14_I/O]
 - Input / Output
 - String Formatting
 - Text / Binary Files
@@ -159,7 +159,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Serialization / Deserialization
 - Context Manager / with
 
-### [Concurrency & Parallelism]
+### [15_Concurrency / Parallelism]
 - Process / Thread
 - Threading
 - Multiprocessing
@@ -174,7 +174,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Semaphore
 - Thread Pool / Process Pool
 
-### [Internals]
+### [16_Internals]
 - CPython
 - Execution Process
 - Bytecode
@@ -185,13 +185,13 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - __dict__ / __slots__
 - C/C++ Extension
 
-### [Optimization]
+### [17_Optimization]
 - Time / Space Complexity
 - Profiling
 - Execution Optimization
 - Memory Optimization
 
-### [Testing & Debugging]
+### [18_Debugging]
 - Logging
 - Debugging
 - unittest
