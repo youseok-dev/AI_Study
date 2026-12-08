@@ -26,7 +26,7 @@ AI, ML, DL, LLM에 관한 공부하고, 공부한 내용을 정리합니다.
 ### [07_RAG]
 - Embedding, Vector DataBase 및 검색
 
-### [08_Agent]
+### [08_AI Agent]
 - AI Agent 설계 및 구현
 
 ### [09_MLOps]
