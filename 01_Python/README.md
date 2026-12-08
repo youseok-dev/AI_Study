@@ -96,15 +96,15 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Structure
 - Function Frame
 - Reference
-- Identify
+- Identity
 - Garbage Collection
 - Circular Reference
 - Weak Reference
-- Swallow Copy
-- Deep Copy
+- Copy
 - Integer Caching
 - String Interning
-- allocate / release
+- allocation / Deallocation
+- CPython Allocator
 
 ### [Iterator]
 - Iterable
@@ -165,7 +165,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Multiprocessing
 - GIL
 - Free-threaded Python
-- Synchronous / Asynchronous
+- Sync / Async
 - Blocking / Non-Blocking
 - Coroutine
 - asyncio
@@ -178,9 +178,9 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - CPython
 - Execution Process
 - Bytecode
-- Python Virtual Machine
-- Python Function Frame
-- Python Object Model
+- Virtual Machine
+- Function Frame
+- Object Model
 - PyObject
 - __dict__ / __slots__
 - C/C++ Extension
