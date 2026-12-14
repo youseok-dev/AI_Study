@@ -9,13 +9,13 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 - 들여쓰기 한 단계가 달라지면 의도하지 않은 결과물이 실행될 수 있습니다.
 
   <br>
+  
+  :bulb: C++
 
-  ```python
-  for hp in [100, 0]:
-      if hp > 0:
-          print("생존")
-      print("플레이어 확인 끝")
-
-  print("전체 확인 끝")
+  ```C++
+  void PrintHello()
+  {
+    std::cout << "Hello" << endl;
+  }
   ```
 
