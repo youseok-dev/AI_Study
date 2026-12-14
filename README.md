@@ -4,8 +4,6 @@ AI, ML, DL, LLM에 관한 공부하고, 공부한 내용을 정리합니다.
 <br>
 <br>
 <br>
-<br>
-<br>
 
 # :computer: Summary
 
