@@ -23,13 +23,35 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
         std::cout << "Hello" << std::endl;
       }      
   }
+  
+  int main()
+  {
+      PrintHello(6);    
+  }
+
   ```
 
+  ```text
+  Hello
+  ```
+  <br>
 
   💡 **Python**
 
   ```python
-  def print_hello(num)
-      if num > 5 :
+  def print_hello(num):        
+      if num > 5:
           print("Hello")
+          return
+      
+      # 여기까지가 함수의 코드
+      print("Bye") 
+
+  print_hello(1)
+  print_hello(6)
+  ```
+
+  ```text
+  Bye
+  Hello
   ```
