@@ -72,7 +72,7 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 <br>
 
 # :book: Dynamic Typing
-- C++ 은 컴파일때 선언된 변수의 Type 이 결정되고 Python 은 실행 중에 변수의 Type 이 결정됩니다.
+- C++ 은 컴파일때 선언된 변수의 Type 이 결정되고 Python 은 $`\color{red}{\textbf{실행 중에 변수의 Type 이 결정}}`$ 됩니다.
 - C++ 에서 int 로 선언한 변수는 다른 int 로 저장 가능하지만 다른 Type 의 변수를 저장하지 못합니다.
 - Python 에서 int 로 선언한 변수를 실행 중에 다른 Type 의 변수로 저장 할 수 있습니다.
 
