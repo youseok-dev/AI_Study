@@ -68,6 +68,8 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 <br>
 <br>
 <br>
+<br>
+<br>
 
 # :book: Dynamic Typing
 - C++
