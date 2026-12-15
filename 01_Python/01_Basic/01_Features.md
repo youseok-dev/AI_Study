@@ -179,18 +179,25 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 <br>
 <br>
 
-# :book: Build & Execute
-- C++ 은 전처리 -> 컴파일 -> 어셈블리 -> 링커 단계를 거쳐 코드를 빌드합니다.
-- Python 은 python.exe -> CPython 컴파일 -> ByteCode 단계를 거쳐 코드를 빌드합니다.
+# :book: Execution
+- C++ 은 전처리 -> 컴파일 -> 어셈블리 -> 링커 -> 실행 단계를 거쳐 코드를 실행합니다.
+- Python 은 python.exe -> CPython 컴파일 -> ByteCode -> Interpreter 단계를 거쳐 코드를 실행합니다.
 
 ```mermaid
 sequenceDiagram
-    participant M as 모듈 코드
-    participant O as outer()
-    participant I as inner()
+    participant S as 셸
+    participant G as g++ 드라이버
+    participant L as 링커
+    participant O as OS / CPU
 
-    M->>O: outer() 호출
-    O->>I: inner() 호출
-    I-->>O: 값 반환
-    O-->>M: 결과 반환
+    rect rgb(234, 242, 255)
+        S->>G: g++ app.cpp -o app
+        Note over G: 전처리 → 컴파일 → 어셈블
+        Note over G: 오브젝트 코드 생성 (.o)
+        G->>L: 링크 요청 (.o 등)
+        L-->>G: 실행 파일 app 생성
+    end
+
+    S->>O: ./app 실행 요청
+    Note over O: 로더가 적재 → CPU가 실행
 ```
