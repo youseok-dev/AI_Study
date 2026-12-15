@@ -183,8 +183,10 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 - C++ 은 전처리 -> 컴파일 -> 어셈블리 -> 링커 단계를 거쳐 코드를 빌드합니다.
 - Python 은 CPython 컴파일 -> 코드 객체 단계를 거쳐 코드를 빌드합니다.
 - $`\color{red}{\textbf{CPython 컴파일 단계는 Token -> Parse -> ByteCode 단계로 구분됩니다.}}`$
+- Python 은 
 
   <br>
   
   <img src="Image/image-1.png" width="35%"> &emsp;&emsp;&emsp;&emsp; <img src="Image/image-2.png" width="35%">
+  * C++ 과 Python 의 Compile 단계에서의 역할이 다르기 때문에, Error 의 종류도 달리 발생합니다.
   
