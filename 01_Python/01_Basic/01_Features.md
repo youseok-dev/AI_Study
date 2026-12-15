@@ -81,10 +81,12 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
   💡 **C++**
 
   ```cpp      
-  int value = 10;
+  #include <string>
 
-  value = 20;                   
-  value = std::string{"Hello"};  // 컴파일 오류
+  int Num = 10;
+
+  Num = 20;                   
+  Num = string{"Hello"};  // 컴파일 오류
   ```
 
   <br>
@@ -114,3 +116,55 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 
 # :book: Reference
 - C++ 은 `=` 를 통해 기본적으로 새로운 변수에 기존 변수의 `값` 을 복사하지만 Python 에서는 같은 객체를 가르키게 됩니다.
+- 즉 C++ 은 `=` 를 통해 개별 객체에 값을 할당하는 것이고 Python 은 같은 객체를 가르키는 변수가 되는것입니다.
+
+  <br>
+
+  💡 **C++**
+
+  ```cpp      
+  #include <print>
+  #include <vector>
+
+  vector<int> Arr_1 = { 1, 2 };
+  vector<int> Arr_2 = Arr_1;
+
+  Arr_1.push_back(3);
+
+  std::println("{}", Arr_1);
+  std::println("{}", Arr_2);  
+  ```
+
+  ```text
+  실행 결과
+
+  [1, 2, 3]
+  [1, 2]
+  ```
+
+  <br>
+
+  💡 **Python**
+
+  ```python
+  a = [1, 2]
+  b = a
+
+  print(a is b)  
+
+  b.append(3)
+  print(a)     
+
+  b = [99]
+  print(a)      
+  print(b)      
+  ```
+
+  ```text
+  실행 결과
+
+  True
+  [1, 2, 3]  
+  [1, 2, 3]  
+  [99]  
+  ```
