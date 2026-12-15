@@ -6,7 +6,6 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 <br>
 <br>
 <br>
-<br>
 
 # 🖥️ Style
 - C++ 에서는 중괄호 `{ }`로 함수, `if`, `for`의 몸체를 구분하고 Python 은 $`\color{red}{\textbf{줄 앞의 들여쓰기 깊이}}`$ 로 어느 블록에 속하는지 결정합니다.
@@ -73,6 +72,8 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 <br>
 <br>
 <br>
+<br>
+<br>
 
 # 🖥️ Dynamic Typing
 - C++ 은 컴파일때 선언된 변수의 Type 이 결정되고 Python 은 $`\color{red}{\textbf{실행 중에 변수의 Type 이 결정}}`$ 됩니다.
@@ -111,6 +112,8 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
   <class 'str'>
   ```
 
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -177,6 +180,8 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
   [99]  
   ```
 
+<br>
+<br>
 <br>
 <br>
 <br>
