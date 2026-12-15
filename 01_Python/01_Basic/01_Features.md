@@ -186,5 +186,5 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 
   <br>
   
-  ![alt text](image-1.png) &nbsp;&nbsp;&nbsp; ![alt text](image-2.png)
+  <img src="image-1.png" alt="C++ 빌드 과정" width="45%">&nbsp;&nbsp;&nbsp;<img src="image-2.png" alt="Python 실행 과정" width="45%">
   
