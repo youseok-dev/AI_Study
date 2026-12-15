@@ -184,9 +184,13 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 - Python 은 python.exe -> CPython 컴파일 -> ByteCode 단계를 거쳐 코드를 빌드합니다.
 
 ```mermaid
-flowchart TD
-    A["파이썬 소스 코드"] --> B["CPython 컴파일"]
-    B -->|성공| C["바이트코드 생성"]
-    C --> D["인터프리터가 바이트코드 실행"]
-    B -->|문법 오류| E["SyntaxError 발생"]
+sequenceDiagram
+    participant M as 모듈 코드
+    participant O as outer()
+    participant I as inner()
+
+    M->>O: outer() 호출
+    O->>I: inner() 호출
+    I-->>O: 값 반환
+    O-->>M: 결과 반환
 ```
