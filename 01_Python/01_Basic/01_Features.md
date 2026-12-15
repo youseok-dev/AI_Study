@@ -83,7 +83,7 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
   ```cpp      
   int value = 10;
 
-  value = 20;                    // 가능
+  value = 20;                   
   value = std::string{"Hello"};  // 컴파일 오류
   ```
 
@@ -93,10 +93,10 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 
   ```python
   value = 10
-  print(type(value))  # <class 'int'>
+  print(type(value)) 
 
   value = "Hello"
-  print(type(value))  # <class 'str'>
+  print(type(value))  
   ```
 
   ```text
