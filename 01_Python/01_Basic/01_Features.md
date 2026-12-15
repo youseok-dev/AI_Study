@@ -105,3 +105,12 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
   <class 'int'>
   <class 'str'>
   ```
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+# :book: Reference
+- C++ 은 `=` 를 통해 기본적으로 새로운 변수에 기존 변수의 `값` 을 복사하지만 Python 에서는 같은 객체를 가르키게 됩니다.
