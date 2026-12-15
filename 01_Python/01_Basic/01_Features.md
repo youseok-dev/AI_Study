@@ -54,7 +54,8 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
       
       # 여기까지가 함수의 코드
       print("Bye") 
-
+  
+    
   print_hello(1)
   print_hello(6)
   ```
