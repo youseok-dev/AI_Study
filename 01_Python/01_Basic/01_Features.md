@@ -30,6 +30,6 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 
   ```python
   def print_hello(num)
-    if num > 5 :
-        print("Hello")
+      if num > 5 :
+          print("Hello")
   ```
