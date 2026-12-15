@@ -152,10 +152,14 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 
   print(a is b)  
 
+  # a, b 같은 객체에 원소 추가
   b.append(3)
+
   print(a)     
 
+  # b 가 다른 객체 참조
   b = [99]
+
   print(a)      
   print(b)      
   ```
