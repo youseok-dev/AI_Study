@@ -74,7 +74,7 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 <br>
 <br>
 
-# :book: Dynamic Typing
+# 🖥️ Dynamic Typing
 - C++ 은 컴파일때 선언된 변수의 Type 이 결정되고 Python 은 $`\color{red}{\textbf{실행 중에 변수의 Type 이 결정}}`$ 됩니다.
 - C++ 에서 int 로 선언한 변수는 다른 int 로 저장 가능하지만 다른 Type 의 변수를 저장하지 못합니다.
 - Python 에서 int 로 선언한 변수를 실행 중에 다른 Type 의 변수로 저장 할 수 있습니다.
@@ -118,7 +118,7 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 <br>
 <br>
 
-# :book: Reference
+# 🖥️ Reference
 - C++ 은 `=` 를 통해 기본적으로 새로운 변수에 기존 변수의 `값` 을 복사하지만 Python 에서는 같은 객체를 가르키게 됩니다.
 - 즉, C++ 은 `=` 를 통해 개별 객체에 값을 할당하는 것이고 Python 은 $`\color{red}{\textbf{같은 객체를 가르키는 변수}}`$ 가 되는 것입니다.
 
@@ -184,7 +184,7 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 <br>
 <br>
 
-# :book: Execution
+# 🖥️ Execution
 - C++ 은 `전처리 -> 컴파일 -> 어셈블리 -> 링커` 단계를 거쳐 코드를 빌드합니다.
 - Python 은 `CPython 컴파일 -> 코드 객체` 단계를 거쳐 코드를 빌드합니다.
 - $`\color{red}{\textbf{CPython 컴파일 단계는 Token -> Parse -> ByteCode 단계로 구분됩니다.}}`$
