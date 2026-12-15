@@ -186,5 +186,5 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 
   <br>
   
-  <img src="Image/image-1.png" width="35%"> &emsp;&emsp;&emsp;&emsp;&emsp; <img src="Image/image-2.png" width="35%">
+  <img src="Image/image-1.png" width="35%"> &emsp;&emsp;&emsp;&emsp; <img src="Image/image-2.png" width="35%">
   
