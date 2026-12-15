@@ -21,11 +21,15 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
       if(Num > 5)
       {
         std::cout << "Hello" << std::endl;
-      }      
+        return;
+      }
+      
+      std::cout << "Bye" << std::endl;
   }
   
   int main()
   {
+      PrintHello(1);    
       PrintHello(6);    
   }
 
@@ -33,7 +37,8 @@ Python 과 C++ 의 대표적인 차이점과 특징을 소개합니다.
 
   ```text
   실행 결과
-
+  
+  Bye
   Hello
   ```
   <br>
