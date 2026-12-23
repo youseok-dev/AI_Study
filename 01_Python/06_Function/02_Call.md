@@ -82,7 +82,13 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   ## 💾 Compile 단계 - Code Object 
-  - 함수
+  - Interpreter 는 소스 코드를 실행하기 전에 ByteCode 를 생성하는 단계인 Compile 단계를 거칩니다.
+  - $`\color{red}{textbf{Source Code (.py) -> Parser -> AST -> Compiler -> Code Object}}`$
+  - 예제 코드 전체를 Compile 하면 Module Code Object 와 `add` Function Code Object 가 생성됩니다.
+
+    <br>
+
+    <img src="Image/image-3.png" width="70%"> 
 
 
   - [Execution](../01_Basic/05_Execution.md)
