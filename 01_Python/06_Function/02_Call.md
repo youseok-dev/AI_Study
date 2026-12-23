@@ -14,8 +14,8 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 메모리 관점
 
   | 구분 | 역할 | 시점 |
   | :--- | :--- | :--- |
-  | <sub>**Code Object**</sub> | 바이트코드와 실행에 필요한 정적 정보 | 소스 코드 컴파일 &emsp;&emsp;&emsp; |
-  | **Function Object** &emsp;&emsp; | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 &emsp;&emsp;&emsp;&emsp;&emsp; | `def` 문 실행 시 |
+  | **Code Object** | 바이트코드와 실행에 필요한 정적 정보 | 소스 코드 컴파일 &emsp;&emsp;&emsp; |
+  | **Function Object** &emsp; | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 &emsp;&emsp;&emsp;&emsp;&emsp; | `def` 문 실행 시 |
   | **Function Frame** | 매개변수, 지역변수, 실행 위치 등 현재 호출 상태 | 함수 호출 시 |
 
 <br>
