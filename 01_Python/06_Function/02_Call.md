@@ -14,7 +14,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   | 구분 | 역할 | 시점 |
   | :--- | :--- | :--- |
-  | **Code Object** | ByteCode 와 실행에 필요한 정적 정보 | 코드 컴파일 시 &emsp; |
+  | **Code Object** | ByteCode 와 실행에 필요한 정적 정보 | 코드 Compile 시 &emsp; |
   | **Function Object** &emsp; | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 &emsp;&emsp;&emsp;&emsp;&emsp; | `def` 문 실행 시 |
   | **Function Frame** | 매개변수, 지역변수, 실행 위치 등 현재 호출 상태 | 함수 호출 시 |
 
@@ -70,8 +70,16 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   ## 💾 동작 과정
   - 함수 호출 과정의 전 과정을 요약, 설명합니다.
-  - $`\color{red}{\textbf{컴파일 -> 모듈 코드 실행 -> 함수 호출 -> 매개변수 바인딩 -> 함수 본문 실행 -> 함수 반환 -> 프레임 정리}}`$ 의 단계로 동작합니다.
+  - $`\color{red}{\textbf{Compile -> Module 실행 -> 함수 호출 -> 매개변수 바인딩 -> 함수 본문 실행 -> 함수 반환 -> 함수 Frame 정리}}`$ 의 단계로 동작합니다.
 
     <br>
     
     <img src="Image/image-2.png" width="70%">    
+
+  <br>
+  <br>  
+  <br>  
+  <br>
+
+  ## 💾 Compile 단계 - Code Object 
+  - 함수

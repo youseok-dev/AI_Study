@@ -135,8 +135,8 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Module
 - Package
 - import / from
-- __init__.py
-- __name__ / __main__
+- \_\_init\_\_`.py
+- \_\_name\_\_ / \_\_main\_\_
 - Search / Loading
 - pip
 - venv
@@ -187,7 +187,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Function Frame
 - Object Model
 - PyObject
-- __dict__ / __slots__
+- \_\_dict\_\_ / \_\_slots\_\_
 - C/C++ Extension
 
 ### [17_Optimization]
