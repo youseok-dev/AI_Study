@@ -85,4 +85,4 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   - 함수
 
 
-  - [함수 호출](./01_Python/01_Basic/05_Execution.md)
+  - [Execution](./01_Python/01_Basic/05_Execution.md)
