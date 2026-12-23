@@ -14,6 +14,21 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 메모리 관점
 
   | 구분 | 역할 | 생성 시점 |
   | :--- | :--- | :--- |
-  | **Code Object** (**코드 객체**) | 바이트코드와 실행에 필요한 정적 정보 | 소스 코드 컴파일 시 |
-  | **Function Object** (**함수 객체**) | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 | `def` 문 실행 시 |
-  | **Function Frame** (**함수 프레임**) | 매개변수, 지역변수, 실행 위치 등 현재 호출 상태 | 함수 호출 시 |
+  | **Code Object** | 바이트코드와 실행에 필요한 정적 정보 | 소스 코드 컴파일 시 |
+  | **Function Object** | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 | `def` 문 실행 시 |
+  | **Function Frame** | 매개변수, 지역변수, 실행 위치 등 현재 호출 상태 | 함수 호출 시 |
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+# 🖥️ Memory Structure
+- C++ 과 마찬가지로 CPython 은 OS 위에서 실행되는 하나의 Process 입니다.
+- Python 에는 **Thread 별로 관리하는 Stack 개념의 Frame Stack 영역이 Heap 영역에 할당**되어 Stack 처럼 사용됩니다.
+- CPython 에 의해 Stack 처럼 관리되고 동작되지만 운영체제가 제공하는 Native Stack 영역 자체는 아닙니다.
+
+  <br>
+
+  <img src="Image/image-1.png" width="25%">
