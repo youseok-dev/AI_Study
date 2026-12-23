@@ -34,7 +34,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   <br>
 
-  <img src="Image/image-1.png" width="65%"> 
+  <img src="Image/image-1.png" width="60%"> 
 
 <br>
 <br>
@@ -74,4 +74,4 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
     <br>
     
-    <img src="Image/image-2.png" width="75%">    
+    <img src="Image/image-2.png" width="70%">    
