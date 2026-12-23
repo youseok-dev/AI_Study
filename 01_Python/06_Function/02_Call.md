@@ -26,7 +26,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 메모리 관점
 
 # 🖥️ Memory Structure
 - C++ 과 마찬가지로 CPython 은 OS 위에서 실행되는 하나의 Process 입니다.
-- Python 에는 **Thread 별로 관리하는 Stack 개념의 Frame Stack 영역이 Heap 영역에 할당**되어 Stack 처럼 사용됩니다.
+- Python 에는 $`\color{red}{\textbf{Thread 별로 관리하는 Stack 개념의 Frame Stack 영역이 Heap 영역에 할당}}`$ 되어 Stack 처럼 사용됩니다.
 - CPython 에 의해 Stack 처럼 관리되고 동작되지만 운영체제가 제공하는 Native Stack 영역 자체는 아닙니다.
 
   <br>
