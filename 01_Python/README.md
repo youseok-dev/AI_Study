@@ -11,7 +11,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 # 📋 Contents
 
 ### [01_Basic]
-- 특징
+- Feature
 - PEP 8
 - Interpreter
 - CPython
@@ -135,7 +135,7 @@ Python의 기본 문법과 내부 동작 원리를 학습하고 정리합니다.
 - Module
 - Package
 - import / from
-- \_\_init\_\_`.py
+- \_\_init\_\_.py
 - \_\_name\_\_ / \_\_main\_\_
 - Search / Loading
 - pip
