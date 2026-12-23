@@ -32,3 +32,5 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 메모리 관점
   <br>
 
   <img src="Image/image-1.png" width="60%"> 
+
+ ![alt text](image.png)
