@@ -1,5 +1,5 @@
 # 📌 Call
-Python 에서 함수를 호출하는 방법과 호출 과정을 메모리 관점에서 공부합니다.
+Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에서 공부합니다.
 
 <br>
 <br>
@@ -32,3 +32,33 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 메모리 관점
   <br>
 
   <img src="Image/image-1.png" width="65%"> 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+# 🖥️ Call
+- 함수 예제 코드를 통해 호출의 각 단계를 Memory 관점에서 설명합니다.
+
+  <br>
+  <br>  
+  <br>  
+  
+  💡 **예제**
+
+  ```python
+  def add(a, b):
+    c = a + b
+    return c
+
+
+  x = 1000
+  y = 2000
+
+  result = add(x, y)
+  ```
+
+  ## 💾 들여쓰기
+  - 함수
