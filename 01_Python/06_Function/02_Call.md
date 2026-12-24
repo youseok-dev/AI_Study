@@ -128,9 +128,9 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
   <br>  
 
-  - Interpreter 가 Module 의 최상위 코드를 읽으며 `def` 를 만나면 Function Object 를 생성합니다.
+  - Interpreter 가 Module 의 최상위 코드를 읽으며 실행중에 `def` 를 만나면 Function Object 를 생성합니다.
   - Interpreter 가 `def` 를 만났을 때 MAKE_FUNTION 과 STORE_NAME 의 ByteCode 를 통해 생성하게 됩니다.
-  - 생성된 Function Object 를 main.\_\_dict\_\_ 가 참조합니다.
+  - $`\color{red}{\textbf{생성된 Function Object 를 main.\_\_dict\_\_ 가 참조하고 add Function Object 는 add Function Code Object 를 참조}}`$ 합니다.
 
     <br>       
         
