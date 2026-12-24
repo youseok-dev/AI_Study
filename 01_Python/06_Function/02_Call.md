@@ -45,8 +45,8 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 <br>
 <br>
 
-# 🖥️ Call
-- 함수 예제 코드를 통해 호출의 각 단계를 Memory 관점에서 설명합니다.
+# 🖥️ Call & Return
+- 함수 예제 코드를 통해 호출괴 회수의 각 단계를 Memory 관점에서 설명합니다.
   
   <br>
 
@@ -117,5 +117,9 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   ## 💾 Module 실행 단계 - Function Object 
-  - Compile 이 완료되면 Interpreter 는 시작 파일, main.py 를 실행시킵니다. 
-  - 
+  - Compile 이 완료되면 Interpreter 는 시작 Module Code Object 를 빈 Module Frame 을 Frame Stack 에 적재합니다.
+  - Interpreter 가 Module 의 최상위 코드를 읽으며 `def` 를 만나면 Function Object 를 생성한다.
+
+    <br>
+
+    ![alt text](image.png)
