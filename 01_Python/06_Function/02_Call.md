@@ -75,7 +75,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
     <br>
     
     <img src="Image/image-2.png" width="65%"> <br>   
-    * 1, 2 는 실행 단계 이며 자세한 내용은 [Execution](../01_Basic/05_Execution.md) Page 참고
+    * 1, 2 는 실행 단계 이며 [Execution](../01_Basic/05_Execution.md) 에서 자세히 설명합니다.
 
   <br>
   <br>  
@@ -90,3 +90,8 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
     <br>
 
     <img src="Image/image-3.png" width="65%">  
+  
+  <br>
+  <br>
+
+  - 중요한 것은 Code Object 에 `a`, `b`, `c` 라는 이름과 필요 Slot 개수는 기록되지만 어떤 객체라 Binding 될지는 결정되지 않은 상태입니다.
