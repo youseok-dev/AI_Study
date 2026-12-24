@@ -53,6 +53,8 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   💡 **예제**
 
   ```python
+  main.py
+
   def add(a, b):
     c = a + b
     return c
@@ -115,4 +117,5 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   ## 💾 Module 실행 단계 - Function Object 
-  - In
+  - Compile 이 완료되면 Interpreter 는 시작 파일, main.py 를 실행시킵니다. 
+  - 
