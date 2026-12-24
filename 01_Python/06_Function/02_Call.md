@@ -132,6 +132,6 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   - main.\_\_dict\_\_ 의 add Slot 에 생성한 Function Object 를 참조하도록합니다.
 
     <br>
-
+    
     <img src="Image/image-5.png" width="100%">   
     
