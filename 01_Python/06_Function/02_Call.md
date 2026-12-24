@@ -121,8 +121,8 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   - Compile 이 완료되면 Interpreter 는 시작 Module Code Object 를 이용해서 빈 Module Frame 을 Frame Stack 에 적재합니다.
   - 생성된 $`\color{red}{\textbf{Module Frame 은 Module Code Object 와 main.\_\_dict\_\_ 를 참조}}`$ 합니다.
 
-    <br>
-   
+    <br>    
+
     <img src="Image/image-4.png" width="100%">    
   
   <br>
