@@ -75,6 +75,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
     <br>
     
     <img src="Image/image-2.png" width="65%">    
+    * 1, 2 는 실행 단계 이며 자세한 내용은 [Execution](../01_Basic/05_Execution.md) Page 참고
 
   <br>
   <br>  
@@ -88,7 +89,4 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
     <br>
 
-    <img src="Image/image-3.png" width="65%"> 
-
-
-  - [Execution](../01_Basic/05_Execution.md)
+    <img src="Image/image-3.png" width="65%">  
