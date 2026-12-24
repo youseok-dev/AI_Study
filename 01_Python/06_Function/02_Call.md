@@ -116,11 +116,15 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>  
   <br>
 
-  ## 💾 Module 실행 단계 - Function Object 
-  - Compile 이 완료되면 Interpreter 는 Module Object 와 해당 Module 의 정보를 담는 __dict__ 객체를 생성하고 Module Object 가 dict 객체를 참조하도록 합니다.
+  ## 💾 Module 실행 단계 - Function Object  
+  - Compile 이전 단계인 CPython 초기화 단계에서는 시작 Module Object 와 Module 의 dict 를 생성하고 Module Object 가 dict 를 참조하도록 되어있다.
   - Compile 이 완료되면 Interpreter 는 시작 Module Code Object 를 이용해서 빈 Module Frame 을 Frame Stack 에 적재합니다.
+
+    <br>
+    
+    <img src="Image/image-4.png" width="65%">    
+
   - Interpreter 가 Module 의 최상위 코드를 읽으며 `def` 를 만나면 Function Object 를 생성한다.
 
     <br>
-
-    ![alt text](image-1.png)
+    <br>    
