@@ -95,3 +95,16 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   - 중요한 것은 Code Object 에 `a`, `b`, `c` 라는 이름과 필요 Slot 개수는 기록되지만 어떤 객체라 Binding 될지는 결정되지 않은 상태입니다.
+  - Code Object 내부에는 다음과 같은 정보가 들어있습니다.
+
+    <br>
+
+    | 멤버 | 역할 |
+    | :--- | :--- |
+    | **co_code** | 실행 할 ByteCode |
+    | **co_consts** &emsp; | 코드에서 사용하는 상수 객체들의 tuple &emsp;&emsp;&emsp;&emsp;&emsp; |
+    | **co_names** | 코드에서 사용하는 이름 |
+    | **co_varnames** | 매개변수 및 지역변수 이름 |
+    | **co_argcount** | 매개변수 개수 |
+    | **co_nlocals** | 지역변수 Slot 개수 |
+    | **co_stacksize** | 실행에 필요한 평가 Stack 의 최대 깊이 |
