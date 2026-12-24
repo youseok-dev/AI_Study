@@ -107,4 +107,4 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
     | **co_varnames** &emsp;&emsp; | 매개변수 및 지역변수 이름 |
     | **co_argcount** | 매개변수 개수 |
     | **co_nlocals** | 지역변수 Slot 개수 |
-    | **co_stacksize** | 실행에 필요한 평가 Stack 의 최대 깊이 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |
+    | **co_stacksize** | 실행에 필요한 평가 Stack 의 최대 깊이 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |
