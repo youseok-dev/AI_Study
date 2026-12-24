@@ -75,7 +75,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
     <br>
     
     <img src="Image/image-2.png" width="65%"> <br>   
-    * 1, 2 는 실행 단계 이며 [Execution](../01_Basic/05_Execution.md) 에서 자세히 설명합니다.
+    $`\color{red}{\textbf{* 1, 2 는 실행 단계 이며 [Execution](../01_Basic/05_Execution.md) 에서 자세히 설명합니다.}}`$
 
   <br>
   <br>  
@@ -108,3 +108,11 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
     | **co_argcount** | 매개변수 개수 |
     | **co_nlocals** | 지역변수 Slot 개수 |
     | **co_stacksize** | 실행에 필요한 평가 Stack 의 최대 깊이 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |
+
+  <br>
+  <br>  
+  <br>  
+  <br>
+
+  ## 💾 Module 실행 단계 - Function Object 
+  - In
