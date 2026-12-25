@@ -15,7 +15,10 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   | 구분 | 역할 | 시점 |
   | :--- | :--- | :--- |
   | **Code Object** | ByteCode 와 실행에 필요한 정적 정보 | 코드 Compile 시 &emsp; |
+  | **Module Object** |  | `def` 문 실행 시 |
+  | **__dict__ Object** &emsp; | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 &emsp;&emsp;&emsp;&emsp;&emsp; | `def` 문 실행 시 |
   | **Function Object** &emsp; | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 &emsp;&emsp;&emsp;&emsp;&emsp; | `def` 문 실행 시 |
+  | **Module Frame** |  |  |
   | **Function Frame** | 매개변수, 지역변수, 실행 위치 등 현재 호출 상태 | 함수 호출 시 |
 
 <br>
@@ -73,7 +76,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   ## 💾 동작 과정
   - 함수 호출 과정의 전 과정을 요약, 설명합니다.
-  - $`\color{red}{\textbf{Compile -> Module 실행 -> 함수 호출 -> 매개변수 바인딩 -> 함수 본문 실행 -> 함수 반환 -> 함수 Frame 정리}}`$ 의 단계로 동작합니다.
+  - $`\color{red}{\textbf{Compile -> Module 실행 -> 함수 호출 -> 매개변수 바인딩 -> 함수 본문 실행 -> 함수 반환 -> 함수 프레임 정리}}`$ 의 단계로 동작합니다.
 
     <br>
     
@@ -118,22 +121,32 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   ## 💾 Module 실행 단계 - Function Object  
-  - Compile 이 완료되면 Interpreter 는 main Module Code Object 를 이용해서 빈 main Module Frame 을 Frame Stack 에 적재합니다.
-  - 생성된 $`\color{red}{\textbf{Module Frame 은 main Module Code Object 와 main.\_\_dict\_\_ 를 참조}}`$ 합니다.
+  - Compile 이 완료되면 Interpreter 는 Module Code Object 를 이용해서 빈 Module Frame 을 Frame Stack 에 적재합니다.
+  - 생성된 $`\color{red}{\textbf{Module Frame 은 Module Code Object 와 \_\_dict\_\_ 를 참조}}`$ 합니다.
 
     <br>            
         
     <img src="Image/image-4.png" width="100%"> <br>
-    $`\color{red}{\textbf{* CPython 초기화 단계에서 시작 Module Object 와 시작.\_\_dict\_\_ 를 생성하고 Module Object 가 시작.\_\_dict\_\_ 를 참조하도록 되어있습니다.}}`$
+    $`\color{red}{\textbf{* CPython 초기화 단계에서 Module Object 와 \_\_dict\_\_ 를 생성하고 Module Object 가 \_\_dict\_\_ 를 참조하도록 되어있습니다.}}`$
   
   <br>
   <br>  
 
-  - Interpreter 가 Module 의 최상위 코드를 읽으며 실행중에 `def` 를 만나면 add Function Object 를 생성합니다.
+  - Interpreter 가 Module 의 최상위 코드를 읽으며 실행중에 `def` 를 만나면 Function Object 를 생성합니다.
   - Interpreter 가 `def` 를 만났을 때 MAKE_FUNTION 과 STORE_NAME 의 ByteCode 를 통해 생성하게 됩니다.
-  - $`\color{red}{\textbf{생성된 Function Object 를 main.\_\_dict\_\_ 가 참조하고 add Function Object 는 add Function Code Object 를 참조}}`$ 합니다.
+  - $`\color{red}{\textbf{생성된 Function Object 를 \_\_dict\_\_ 가 참조하고 Function Object 는 Function Code Object 를 참조}}`$ 합니다.
 
     <br>       
         
     <img src="Image/image-5.png" width="100%">   
+  
+  <br>
+  <br>
+
+  - Module 실행 중에 def 문으로 Function Object 를 생성한 뒤에는 다음 최상위 코드인 x = 1000, y = 2000 코드를 실행합니다.
+  - 먼저 x = 1000 을 실행하면 Interpreter 는 Module Frame 에서 참조하는 $`\color{red}{\textbf{Module Code Object 에서 저장중인 x 참조를 평가 스택이 참조}}`$ 하도록합니다.
+
+    <br>
+
+    <img src="Image/image-6.png" width="100%">
     
