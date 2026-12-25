@@ -144,9 +144,18 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   - Module 실행 중에 def 문으로 Function Object 를 생성한 뒤에는 다음 최상위 코드인 x = 1000, y = 2000 코드를 실행합니다.
-  - 먼저 x = 1000 을 실행하면 Interpreter 는 Module Frame 에서 참조하는 $`\color{red}{\textbf{Module Code Object 에서 저장중인 x 참조를 평가 스택이 참조}}`$ 하도록합니다.
+  - x = 1000 실행하면 Interpreter 는 Module Frame 에서 참조하는 $`\color{red}{\textbf{Module Code Object 의 x 참조를 평가 스택이 참조}}`$ 하도록합니다.
 
-    <br>
-
-    <img src="Image/image-6.png" width="100%">
+    <br>    
     
+    <img src="Image/image-6.png" width="100%">
+
+  <br>  
+  <br>  
+  
+  - 평가 스택이 참조하는 정수 1000 객체를 Module Frame 이 참조하는 \_\_dict\_\_ 의 x Slot 이 참조하도록 연결합니다.
+    
+    <br>
+    
+    <img src="Image/image-7.png" width="100%">
+  
