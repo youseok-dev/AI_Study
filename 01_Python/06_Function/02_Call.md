@@ -122,7 +122,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   - 생성된 $`\color{red}{\textbf{Module Frame 은 main Module Code Object 와 main.\_\_dict\_\_ 를 참조}}`$ 합니다.
 
     <br>            
-    
+        
     <img src="Image/image-4.png" width="100%"> <br>
     $`\color{red}{\textbf{* CPython 초기화 단계에서 시작 Module Object 와 시작.\_\_dict\_\_ 를 생성하고 Module Object 가 시작.\_\_dict\_\_ 를 참조하도록 되어있습니다.}}`$
   
