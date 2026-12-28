@@ -122,19 +122,19 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   ## 💾 Module 실행 단계 - Function Object  
   - Compile 이 완료되면 Interpreter 는 Module Code Object 를 이용해서 빈 Module Frame 을 Frame Stack 에 적재합니다.
-  - 생성된 $`\color{red}{\textbf{Module Frame 은 Module Code Object 와 \_\_dict\_\_ 객체 를 참조}}`$ 합니다.
+  - 생성된 $`\color{red}{\textbf{Module Frame 은 Module Code Object 와 \_\_dict\_\_ 객체를 참조}}`$ 합니다.
 
     <br>            
         
     <img src="Image/image-4.png" width="100%"> <br>
-    $`\color{red}{\textbf{* CPython 초기화 단계에서 Module Object 와 \_\_dict\_\_ 객체 를 생성하고 Module Object 가 \_\_dict\_\_ 객체 를 참조하도록 되어있습니다.}}`$
+    $`\color{red}{\textbf{* CPython 초기화 단계에서 Module Object 와 \_\_dict\_\_ 객체를 생성하고 Module Object 가 \_\_dict\_\_ 객체를 참조하도록 되어있습니다.}}`$
   
   <br>
   <br>  
 
   - Interpreter 가 Module 의 최상위 코드를 읽으며 실행중에 `def` 를 만나면 Function Object 를 생성합니다.
   - Interpreter 가 `def` 를 만났을 때 MAKE_FUNTION 과 STORE_NAME 의 ByteCode 를 통해 생성하게 됩니다.
-  - $`\color{red}{\textbf{생성된 Function Object 를 \_\_dict\_\_ 객체 가 참조하고 Function Object 는 Function Code Object 를 참조}}`$ 합니다.
+  - $`\color{red}{\textbf{생성된 Function Object 를 \_\_dict\_\_ 객체가 참조하고 Function Object 는 Function Code Object 를 참조}}`$ 합니다.
 
     <br>       
         
