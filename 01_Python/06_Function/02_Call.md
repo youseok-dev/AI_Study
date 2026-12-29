@@ -173,3 +173,23 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
     <img src="Image/image-9.png" width="100%">
   
+  <br>  
+  <br>
+
+  - 이제 result = add(x, y) 를 실행하면 먼저 \_\_dict\_\_ 객체의 add, x, y 참조를 Module Frame 의 평가 스택에 저장합니다.
+
+    <br>
+
+    <img src="Image/image-10.png" width="100%">
+  
+  <br>  
+  <br>
+
+  - 평가 스택에 저장된 후에는 Interpreter 가 Function Frame 을 Python Frame Stack 에 적재합니다.  
+  - Interpreter 는 Function Object 와 Function Code Object 정보로 Function Frame 의 Slot 정보들을 구성하고 참조를 저장합니다.
+  - 다음 단계로 Module Frame 의 평가 스택의 Parameter x, y 의 참조를 Function Frame 의 a, b Slot 에 저장합니다.
+
+    <br>
+
+    <img src="Image/image-11.png" width="100%">
+  
