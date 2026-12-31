@@ -221,16 +221,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
     <img src="Image/image-14.png" width="100%">
 
 
-    <details open>
-    <summary>1단계 · 모듈 프레임의 평가 스택에 참조 저장</summary>
-
-    <img src="Image/image-10.png" width="100%" alt="모듈 프레임의 평가 스택">
-
-    </details>
-
-    <details>
-    <summary>2단계 · 함수 프레임 생성 및 매개변수 슬롯 설정</summary>
-
-    <img src="Image/image-11.png" width="100%" alt="함수 프레임의 매개변수 슬롯">
-
-    </details>
+    <p align="center">
+    <img src="../images/2.png" width="600"><br>
+    <a href="1.md">◀ 이전</a> &nbsp; 2 / 3 &nbsp; <a href="3.md">다음 ▶</a>
+    </p>
