@@ -221,7 +221,4 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
     <img src="Image/image-14.png" width="100%">
 
 
-    <p align="center">
-    <img src="../images/2.png" width="600"><br>
-    <a href="1.md">◀ 이전</a> &nbsp; 2 / 3 &nbsp; <a href="3.md">다음 ▶</a>
-    </p>
+    [함수 호출 과정 보기](https://youseok-dev.github.io/AI_Study/01_Python/06_Function/call-steps.html)
