@@ -132,9 +132,8 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
   <br>  
 
-  - Interpreter 가 Module 의 최상위 코드를 읽으며 실행중에 `def` 를 만나면 Function Object 를 생성합니다.
-  - Interpreter 가 `def` 를 만났을 때 MAKE_FUNTION 과 STORE_NAME 의 ByteCode 를 통해 생성하게 됩니다.
-  - $`\color{red}{\textbf{생성된 Function Object 를 \_\_dict\_\_ 객체가 참조하고 Function Object 는 Function Code Object 를 참조}}`$ 합니다.
+  - Interpreter 가 Module 의 최상위 코드를 읽으며 실행중에 `def` 를 만나면 $`\color{red}{\textbf{MAKE_FUNTION 를 통해 Function Object 를 생성}}`$ 합니다.  
+  - $`\color{red}{\textbf{생성된 Function Object STORE_NAME 을 통해 \_\_dict\_\_ 객체가 참조하고 Function Object 는 Function Code Object 를 참조}}`$ 합니다.
 
     <br>       
         
@@ -143,35 +142,19 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
   <br>
 
-  - Module 실행 중에 def 문으로 Function Object 를 생성한 뒤에는 다음 최상위 코드인 x = 1000, y = 2000 코드를 실행합니다.
+  - 다음 최상위 코드인 x = 1000 코드를 실행합니다.
   - x = 1000 실행하면 Interpreter 는 Module Frame 에서 참조하는 $`\color{red}{\textbf{Module Code Object 의 x 참조를 평가 스택이 참조}}`$ 하도록합니다.
-
-    <br>    
-    
-    <img src="Image/image-6.png" width="100%">
-
-  <br>  
-  <br>  
-  
   - 평가 스택이 참조하는 정수 1000 객체를 Module Frame 이 참조하는 \_\_dict\_\_ 객체의 x Slot 이 참조하도록 연결합니다.
   - \_\_dict\_\_ 객체의 x Slot 에 참조가 연결된 뒤에는 Module Frame 의 평가 스택을 초기화합니다.
+  - 다음 최상위 코드인 y = 2000 코드도 위의 단계를 거쳐 \_\_dict\_\_ 객체의 y Slot 객체가 정수 2000 객체를 참조하도록 연결하고 평가 스택을 초기화합니다.
+
+    <br>    
+        
+    <img src="Image/image-6.png" width="100%">
 
     <br>
-    
+
     <img src="Image/image-7.png" width="100%">
-
-  <br>  
-  <br>
-
-  - 위와 같은 방식으로 y = 2000 코드를 실행해서 \_\_dict\_\_ 객체의 y Slot 이 정수 2000 객체를 참조하도록 연결합니다.
-
-    <br>
-
-    <img src="Image/image-8.png" width="100%">  
-
-    <br>
-
-    <img src="Image/image-9.png" width="100%">
   
   <br>
   <br>  
@@ -179,11 +162,11 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   ## 💾 Function 실행 단계 - Function Frame
-  - 이제 result = add(x, y) 를 실행하면 먼저 \_\_dict\_\_ 객체의 add, x, y 참조를 Module Frame 의 평가 스택에 저장합니다.
+  - 다음 최상위 코드인 result = add(x, y) 를 실행하면 먼저 \_\_dict\_\_ 객체의 add, x, y 참조를 Module Frame 의 평가 스택에 저장합니다.
 
     <br>    
-    
-    <img src="Image/image-10.png" width="100%">
+        
+    <img src="Image/image-8.png" width="100%">
   
   <br>  
   <br>
@@ -192,33 +175,22 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   - Interpreter 는 Function Object 와 Function Code Object 정보로 Function Frame 의 Slot 정보들을 구성하고 참조를 저장합니다.
   - 다음 단계로 $`\color{red}{\textbf{Module Frame 의 평가 스택의 Parameter x, y 의 참조를 Function Frame 의 a, b Slot 에 저장}}`$ 합니다.
 
-    <br>
+    <br>   
         
-    <img src="Image/image-11.png" width="100%">
+    <img src="Image/image-9.png" width="100%">
   
   <br>
   <br>
 
   - Parameter x, y 값을 Function Frame 에 갱신 후에 Function Code Object 를 통해 함수 본문을 실행하게된다.
-  - 먼저 Function Frame 의 $`\color{red}{\textbf{a, b 의 값을 Function Frame 의 평가 스택이 참조}}`$ 하도록 한다. (LOAD_FAST a, LOAD_FAST b)
-
-    <br>
-        
-    <img src="Image/image-12.png" width="100%">
-  
-  <br>
-  <br>
-
+  - 먼저 Function Frame 의 $`\color{red}{\textbf{a, b 의 값을 LOAD_FAST a, LOAD_FAST b 를 통해 Function Frame 의 평가 스택이 참조}}`$ 하도록 한다. 
   - a, b 가 참조하는 객체를 평가 스택이 참조하면 BINARY_OP + 를 통해 $`\color{red}{\textbf{a + b 연산 계산 후 평가 스택이 참조}}`$ 하도록 한다.
   - 평가 스택에서 참조하는 연산된 객체를 Function Frame 의 c Slot 이 참조하도록 한다.
 
     <br>
     
-    <img src="Image/image-13.png" width="100%">
-
-    <br>
-
-    <img src="Image/image-14.png" width="100%">
-
-
-    [함수 호출 과정 보기](https://youseok-dev.github.io/AI_Study/01_Python/06_Function/call-steps.html)
+    <img src="Image/image-10.png" width="100%">
+  
+  <br>
+  <br>
+    
