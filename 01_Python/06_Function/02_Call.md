@@ -222,8 +222,8 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
   <br>
 
-  - 위 과정이 끝나면 STORE_NAME result 를 통해 Module Frame 의 평가 스택에 저장된 정수 3000 객체를 \_\_dict\_\_ 객체의 result Slot 이 참조하도록 합니다.
-  - result Slot 참조가 갱신되면 Module Frame 의 평가 스택이 초기화되며 함수 호출, 반환 과정은 끝이납니다.
+  - STORE_NAME result 를 통해 Module Frame 의 평가 스택에 저장된 정수 3000 객체를 \_\_dict\_\_ 객체의 result Slot 이 참조하도록 합니다.
+  - result Slot 참조가 갱신되면 Module Frame 의 평가 스택이 초기화되며 함수 호출, 반환 과정은 끝이 납니다.
 
     <br>
     
