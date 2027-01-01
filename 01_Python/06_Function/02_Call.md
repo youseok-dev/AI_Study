@@ -76,7 +76,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   ## 💾 동작 과정
   - 함수 호출 과정의 전 과정을 요약, 설명합니다.
-  - $`\color{red}{\textbf{Compile -> Module 실행 -> Function 호출 -> Function 실행 -> Function 반환 -> Function Frame 정리}}`$ 의 단계로 동작합니다.
+  - $`\color{red}{\textbf{Compile -> Module 실행 -> Function 호출 -> Function 실행 -> Function 반환}}`$ 의 단계로 동작합니다.
 
     <br>
     
@@ -188,7 +188,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   - Parameter x, y 값을 Function Frame 에 갱신 후에 Function Code Object 를 통해 함수 본문을 실행하게된다.
   - 먼저 Function Frame 의 a, b 의 값을 $`\color{red}{\textbf{LOAD\_FAST a, LOAD\_FAST b}}`$ 를 통해 Function Frame 의 평가 스택이 참조 하도록 한다. 
-  - a, b 가 참조하는 객체를 평가 스택이 참조하면 $`\color{red}{\textbf{BINARY_OP +}}`$ 를 통해 a + b 연산 계산 후 평가 스택이 참조 하도록 한다.
+  - a, b 가 참조하는 객체를 평가 스택이 참조하면 $`\color{red}{\textbf{BINARY\_OP +}}`$ 를 통해 a + b 연산 계산 후 평가 스택이 참조 하도록 한다.
   - 평가 스택에서 참조하는 연산된 객체를 $`\color{red}{\textbf{LOAD\_FAST c}}`$ 를 통해 Function Frame 의 c Slot 이 참조하도록 한다.
 
     <br>
@@ -200,5 +200,5 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>  
   <br>
 
-  ## 💾 Function 반환 단계 - LOAD\_FAST 
+  ## 💾 Function 반환 단계 
     
