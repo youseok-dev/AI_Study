@@ -146,7 +146,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   - x = 1000 실행하면 Interpreter 는 Module Frame 에서 참조하는 $`\color{red}{\textbf{Module Code Object 의 x 참조를 평가 스택이 참조}}`$ 하도록합니다.
   - 평가 스택이 참조하는 정수 1000 객체를 Module Frame 이 참조하는 \_\_dict\_\_ 객체의 x Slot 이 참조하도록 연결합니다.
   - \_\_dict\_\_ 객체의 x Slot 에 참조가 연결된 뒤에는 Module Frame 의 평가 스택을 초기화합니다.
-  - 다음 최상위 코드인 y = 2000 코드도 위의 단계를 거쳐 \_\_dict\_\_ 객체의 y Slot 객체가 정수 2000 객체를 참조하도록 연결하고 평가 스택을 초기화합니다.
+  - y = 2000 코드도 위의 단계를 거쳐 \_\_dict\_\_ 객체의 y Slot 객체가 정수 2000 객체를 참조하도록 연결하고 평가 스택을 초기화합니다.
 
     <br>    
         
