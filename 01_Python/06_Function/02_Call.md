@@ -186,10 +186,10 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   ## 💾 Function 실행 단계 
 
-  - Parameter x, y 값을 Function Frame 에 갱신 후에 Function Code Object 를 통해 함수 본문을 실행하게된다.
-  - 먼저 Function Frame 의 a, b 의 값을 $`\color{red}{\textbf{LOAD\_FAST a, LOAD\_FAST b}}`$ 를 통해 Function Frame 의 평가 스택이 참조 하도록 한다. 
-  - a, b 가 참조하는 객체를 평가 스택이 참조하면 $`\color{red}{\textbf{BINARY\_OP +}}`$ 를 통해 a + b 연산 계산 후 평가 스택이 참조 하도록 한다.
-  - 평가 스택에서 참조하는 연산된 객체를 $`\color{red}{\textbf{LOAD\_FAST c}}`$ 를 통해 Function Frame 의 c Slot 이 참조하도록 한다.
+  - Parameter x, y 값을 Function Frame 에 갱신 후에 Function Code Object 를 통해 함수 본문을 실행하게 됩니다.
+  - 먼저 Function Frame 의 a, b 의 값을 $`\color{red}{\textbf{LOAD\_FAST a, LOAD\_FAST b}}`$ 를 통해 Function Frame 의 평가 스택이 참조 하도록 합니다. 
+  - a, b 가 참조하는 객체를 평가 스택이 참조하면 $`\color{red}{\textbf{BINARY\_OP +}}`$ 를 통해 a + b 연산 계산 후 평가 스택이 참조 하도록 합니다.
+  - 평가 스택에서 참조하는 연산된 객체를 $`\color{red}{\textbf{LOAD\_FAST c}}`$ 를 통해 Function Frame 의 c Slot 이 참조하도록 합니다.
 
     <br>
     
@@ -201,4 +201,35 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   ## 💾 Function 반환 단계 
+
+  - 다음 최상위 코드인 return c 가 실행되면 $`\color{red}{\textbf{RETURN\_VALUE}}`$ 를 통해 반환 값을 확보합니다.
+  - 반환 값은 Interpreter 의 C 지역변수 영역에 저장되고 Function Frame 은 Python Frame Stack 에서 제거됩니다.
+
+    <br>
+    
+    <img src="Image/image-11.png" width="100%">
+
+  <br>
+  <br>
+
+  - C 지역변수 영역에 저장된 반환 값은 Module Frame 의 평가 스택이 참조하도록 합니다.
+  - 평가 스택이 참조한 후에는 C 지역변수에 저장한 반환 값은 제거합니다.
+    
+    <br>
+    
+    <img src="Image/image-12.png" width="100%">
+  
+  <br>
+  <br>
+
+  - 위 과정이 끝나면 STORE_NAME result 를 통해 Module Frame 의 평가 스택에 저장된 정수 3000 객체를 \_\_dict\_\_ 객체의 result Slot 이 참조하도록 합니다.
+  - result Slot 참조가 갱신되면 Module Frame 의 평가 스택이 초기화되며 함수 호출, 반환 과정은 끝이납니다.
+
+    <br>
+    
+    <img src="Image/image-13.png" width="100%">
+
+    <br>
+    
+    <img src="Image/image-14.png" width="100%">
     
