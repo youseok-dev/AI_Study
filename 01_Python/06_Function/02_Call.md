@@ -88,7 +88,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>  
   <br>
 
-  ## 💾 Compile 단계 - Code Object 
+  ## 💾 Compile 단계
   - Interpreter 는 소스 코드를 실행하기 전에 ByteCode 를 생성하는 단계인 Compile 단계를 거칩니다.
   - $`\color{red}{\textbf{Source Code (.py) -> Parser -> AST -> Compiler -> Code Object}}`$
   - 예제 코드 전체를 Compile 하면 Module Code Object 와 `add` Function Code Object 가 생성됩니다.
@@ -120,7 +120,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>  
   <br>
 
-  ## 💾 Module 실행 단계 - Function Object  
+  ## 💾 Module 실행 단계  
   - Compile 이 완료되면 Interpreter 는 Module Code Object 를 이용해서 빈 Module Frame 을 Frame Stack 에 적재합니다.
   - 생성된 $`\color{red}{\textbf{Module Frame 은 Module Code Object 와 \_\_dict\_\_ 객체를 참조}}`$ 합니다.
 
@@ -161,7 +161,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>  
   <br>
 
-  ## 💾 Function 호출 단계 - Function Frame
+  ## 💾 Function 호출 단계 
   - 다음 최상위 코드인 result = add(x, y) 를 실행하면 먼저 \_\_dict\_\_ 객체의 add, x, y 참조를 Module Frame 의 평가 스택에 저장합니다.
 
     <br>    
@@ -184,7 +184,7 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>  
   <br>
 
-  ## 💾 Function 실행 단계 - RETURN_VALUE 
+  ## 💾 Function 실행 단계 
 
   - Parameter x, y 값을 Function Frame 에 갱신 후에 Function Code Object 를 통해 함수 본문을 실행하게된다.
   - 먼저 Function Frame 의 a, b 의 값을 $`\color{red}{\textbf{LOAD\_FAST a, LOAD\_FAST b}}`$ 를 통해 Function Frame 의 평가 스택이 참조 하도록 한다. 
