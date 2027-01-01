@@ -132,8 +132,8 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
   <br>  
 
-  - Interpreter 가 Module 의 최상위 코드를 읽으며 실행중에 `def` 를 만나면 $`\color{red}{\textbf{MAKE\_FUNTION 를 통해 Function Object 를 생성}}`$ 합니다.  
-  - $`\color{red}{\textbf{STORE\_NAME 을 통해 생성된 Function Object 는 \_\_dict\_\_ 객체가 참조하고 Function Object 는 Function Code Object 를 참조}}`$ 합니다.
+  - Interpreter 가 Module 의 최상위 코드를 읽으며 실행중에 `def` 를 만나면 $`\color{red}{\textbf{MAKE\_FUNTION}}`$ 를 통해 Function Object 를 생성합니다.  
+  - $`\color{red}{\textbf{STORE\_NAME}}`$ 을 통해 생성된 Function Object 는 \_\_dict\_\_ 객체가 참조하고 Function Object 는 Function Code Object 를 참조합니다.
 
     <br>       
         
@@ -183,9 +183,9 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
   <br>
 
   - Parameter x, y 값을 Function Frame 에 갱신 후에 Function Code Object 를 통해 함수 본문을 실행하게된다.
-  - 먼저 Function Frame 의 $`\color{red}{\textbf{a, b 의 값을 LOAD\_FAST a, LOAD\_FAST b 를 통해 Function Frame 의 평가 스택이 참조}}`$ 하도록 한다. 
-  - a, b 가 참조하는 객체를 평가 스택이 참조하면 BINARY_OP + 를 통해 $`\color{red}{\textbf{a + b 연산 계산 후 평가 스택이 참조}}`$ 하도록 한다.
-  - 평가 스택에서 참조하는 연산된 객체를 Function Frame 의 c Slot 이 참조하도록 한다.
+  - 먼저 Function Frame 의 a, b 의 값을 $`\color{red}{\textbf{LOAD\_FAST a, LOAD\_FAST b}}`$ 를 통해 Function Frame 의 평가 스택이 참조 하도록 한다. 
+  - a, b 가 참조하는 객체를 평가 스택이 참조하면 $`\color{red}{\textbf{BINARY_OP +}}`$ 를 통해 a + b 연산 계산 후 평가 스택이 참조 하도록 한다.
+  - 평가 스택에서 참조하는 연산된 객체를 $`\color{red}{\textbf{LOAD\_FAST c}}`$ 를 통해 Function Frame 의 c Slot 이 참조하도록 한다.
 
     <br>
     
