@@ -14,11 +14,11 @@ Python 에서 함수를 호출하는 방법과 호출 과정을 Memory 관점에
 
   | 구분 | 역할 | 시점 |
   | :--- | :--- | :--- |
-  | **Code Object** | ByteCode 와 실행에 필요한 정적 정보 | 코드 Compile 시 &emsp; |
-  | **Module Object** |  | `def` 문 실행 시 |
-  | **__dict__ Object** &emsp; | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 &emsp;&emsp;&emsp;&emsp;&emsp; | `def` 문 실행 시 |
-  | **Function Object** &emsp; | 코드 객체와 실행 환경을 연결하는 호출 가능한 객체 &emsp;&emsp;&emsp;&emsp;&emsp; | `def` 문 실행 시 |
-  | **Module Frame** |  |  |
+  | **Code Object** | ByteCode 와 실행에 필요한 정적 정보 | Compile 시 &emsp; |
+  | **Module Object** | Module 의 namespace 를 `__dict__`로 제공 | Compile, import 시 |
+  | **__dict__ Object** &emsp; | Module 에 정의된 이름을 Key 로, 해당 객체의 참조를 값으로 저장 &emsp;&emsp;&emsp;&emsp;&emsp; | Module 실행 시 |
+  | **Function Object** &emsp; | Function Code Object 와 전역 namespace 참조하는 호출 가능한 객체 &emsp;&emsp;&emsp;&emsp;&emsp; | `def` 문 실행 시 |
+  | **Module Frame** | Module 의 최상위 코드를 실행하며, 실행 위치와 평가 스택을 관리 | Module 실행 시 |
   | **Function Frame** | 매개변수, 지역변수, 실행 위치 등 현재 호출 상태 | 함수 호출 시 |
 
 <br>
